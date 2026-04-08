@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HMO Consultores y Auditores</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+<header style="background:black; color:white; padding:15px; text-align:center;">
+    <h1>HMO Consultores y Auditores</h1>
+    <p>Control de Retiros reales de Clientes</p>
+</header>
+
+<nav style="margin:20px;">
+    <a href="/clientes/">Clientes</a> |
+    <a href="/retiros/">Retiros</a>
+</nav>
+
+<main style="width:80%; margin:auto; margin-top:20px;">
+    {% block content %}
+    {% endblock %}
+</main>
+
+</body>
+</html>

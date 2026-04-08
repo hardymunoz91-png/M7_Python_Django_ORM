@@ -1,0 +1,16 @@
+@startuml_hmo_retiros  
+class Cliente {
+    id
+    nombre
+    rut
+}
+
+class Retiro {
+    id
+    fecha
+    monto
+    descripcion
+}
+
+Cliente "1" --> "N" Retiro
+@enduml
